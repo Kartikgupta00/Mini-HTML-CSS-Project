@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.main_box{
+    background: url(photo.jpg);
+    height:100vh;
+    background-size: cover;
+}
+
+.btn_one{
+   color: white;
+   font-size: 30px;
+   font-weight: 700px;
+   position: absolute;
+   left: 16px;
+   line-height: 60px;
+   cursor: pointer;   
+}
+
+.sidebar_menu{
+    position: fixed;
+    left: -350px;
+    height: 100vh;
+    width: 300px;
+    background-color: rgb(255, 255, 255, 0.1);
+    box-shadow: 0 0 6px rgb(255, 255, 255,0.5);
+    transition: all 0.3s linear;
+}
+
+.sidebar_menu .logo{
+    position: absolute;
+    width: 100%;
+    line-height: 60px;
+    box-shadow: 0 0 4px rgb(255, 255, 255,0.5); 
+}
+
+.sidebar_menu .logo a{
+    position: absolute;
+    left: 50px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500px; 
+}
+
+.sidebar_menu .btn_two i{
+   color: gray;
+   font-size: 25px;
+   line-height: 60px;
+   position: absolute;
+   left: 270px;
+   cursor: pointer;
+}
+
+.sidebar_menu .menu{
+    position: absolute;
+    top: 80px;
+    width: 100%;
+}
+
+.sidebar_menu .menu li{
+    margin: 6px;
+    padding: 14px 20px;
+}
+
+.sidebar_menu .menu i,a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.sidebar_menu .menu i{
+    padding: 8px;
+}
+
+.sidebar_menu .social_media{
+    color: white;
+    opacity: 0.5;
+    position: absolute;
+    left: 25%;
+    bottom: 50px;
+}
+
+.sidebar_menu .social_media i{
+    color: white;
+    opacity: 0.5;
+    padding: 0 5px;
+}
+
+#check{
+    display: none;
+}
+
+.sidebar_menu .menu li:hover{
+    box-shadow: 0 0 4px rgb(255, 255, 255,0.5);
+}
+
+.btn_one:hover{
+    font-size: 40px;
+}
+
+.sidebar_menu .social_media i:hover{
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+#check:checked ~ .sidebar_menu{
+    left: 0;
+}
+
+#check:checked ~ .btn_one i{
+    opacity: 0;
+}
+
+.hero_section {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.hero_section h1 {
+    font-size: 50px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.hero_section p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero_btn {
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.hero_btn:hover {
+    background-color: gray;
+    color: white;
+}
+
+.gallery_section {
+    padding: 80px 10%;
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+}
+
+.gallery_section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.gallery_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery_item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.gallery_item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.4s ease;
+    filter: grayscale(100%);
+}
+
+.gallery_item:hover img {
+    transform: scale(1.1);
+    filter: grayscale(0%);
+}
+
+.item_text {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+
+    .sidebar_menu {
+        width: 100%;
+        left: -100%;
+    }
+    
+    .sidebar_menu .btn_two i {
+        left: 85%;
+    }
+    
+    .hero_section {
+        width: 90%;
+    }
+    
+    .hero_section h1 {
+        font-size: 35px;
+    }
+    
+    .hero_section p {
+        font-size: 16px;
+    }
+    
+    .gallery_section {
+        padding: 50px 5%;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
